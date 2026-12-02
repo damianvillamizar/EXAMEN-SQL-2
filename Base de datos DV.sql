@@ -52,6 +52,11 @@ INSERT INTO pacientes (id_persona, id_medico_asignado, num_historia_clinica, fec
 (10, 1, 'HC-5', '2024-01-14'),
 (11, 1, 'HC-6', '2024-01-15');
 
+INSERT INTO atenciones_medicas (id_paciente, id_medico, fecha_atencion, motivo) VALUES
+(1, 1, '2024-01-07 10:00:00', 'Control'),
+(2, 3, '2024-01-05 11:00:00', 'Consulta en sustitucion'),
+(3, 2, '2024-01-02 09:00:00', 'Pediatria');
+
 INSERT INTO vacaciones (tipo_persona, id_medico, id_empleado, fecha_inicio, fecha_fin, dias_totales, estado) VALUES
 ('EMPLEADO', NULL, 1, '2026-01-10', '2026-01-22', 12, 'DISFRUTADA'),
 ('EMPLEADO', NULL, 2, '2026-07-01', '2026-07-25', 25, 'PLANIFICADA'),
